@@ -1,5 +1,8 @@
 # Livepeer Java SDK
 
+> [!WARNING]
+> **Deprecated.** This SDK was built for Livepeer Studio, which has closed. See the [transition post](https://livepeer.org/blog/frameworks-livepeer-studio-transition).
+
 The Livepeer Java SDK provides convenient access to the Livepeer Studio API from
 applications written in Java.
 
